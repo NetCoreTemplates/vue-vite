@@ -1,18 +1,16 @@
 
-# .NET 8.0 Vue 3 + Vite + Tailwindcss Template
+# .NET 10.0 Vue 3 + Vite + Tailwindcss Template
 
 ![](https://raw.githubusercontent.com/ServiceStack/Assets/master/csharp-templates/vue-vite.png)
 ![](https://raw.githubusercontent.com/ServiceStack/Assets/master/csharp-templates/start/vue-vite.png)
 
-> Browse [source code](https://github.com/NetCoreTemplates/vue-vite) and install with [x new](https://docs.servicestack.net/dotnet-new):
-
-This template should help get you started developing with Vue 3 and Typescript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+> Browse [source code](https://github.com/NetCoreTemplates/vue-vite) and install with:
 
 ```bash
-$ dotnet tool install -g x
-
-$ x new vue-vite ProjectName
+npx create-net vue-vite ProjectName
 ```
+
+This template should help get you started developing with Vue 3 and Typescript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
 
 ## Getting Started
 

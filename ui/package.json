@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "scripts": {
     "dev": "vite --open",
-    "dtos": "cd src && x ts",
+    "dtos": "npx get-dtos ts",
     "build": "vue-tsc --noEmit && vite build --emptyOutDir",
     "build:local": "vue-tsc --noEmit && vite build --mode development --emptyOutDir",
     "publish": "npm run build && dotnet publish ../api/MyApp/MyApp.csproj -c Release",
